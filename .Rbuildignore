@@ -5,3 +5,4 @@
 ^\.Rproj\.user$
 ^\.github$
 ^README\.Rmd$
+^data-raw$
