@@ -1,7 +1,7 @@
 Package: itssl
 Type: Package
 Title: Functions For An Internal TSL Statistics Workshop
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: c(
     person("Dan", "MacLean", email = "dan.maclean@tsl.ac.uk",role = c("cre","aut"))
     )
@@ -15,12 +15,10 @@ Imports:
     dplyr,
     fGarch,
     ggplot2,
-    ggthemes,
-    gridGraphics,
+    knitr,
     magrittr,
-    multcomp,
-    rcompanion,
-    readr,
     scatterplot3d,
-    tidyr
+    tibble,
+    tidyr,
+    tidyselect
 RoxygenNote: 7.1.1
